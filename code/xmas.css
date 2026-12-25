@@ -1,0 +1,106 @@
+:root {
+    --white: #F1FAEE;
+    --red: #BC243D;
+    --yellow: #ffde59;
+}
+
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: cursive;
+}
+
+.box {
+    text-align: right;
+    justify-content: right;
+    align-items: center;
+    width: 450px;
+    height: 650px;
+    margin: 20px;
+    display: flex;
+}
+
+h1 {
+    color: var(--white);
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+input.image-toggler {
+  display: none;
+}
+
+img.full {
+  display: none;
+}
+
+input.image-toggler:checked + img.thumbnail {
+  display: none;
+}
+
+input.image-toggler:checked + img.thumbnail + img.full {
+  display: block;
+}
+
+label .thumbnail {
+  cursor: pointer;
+  width: 80%;
+  height: 80%;
+}
+
+label .full {
+    cursor: pointer;
+    width: 80%;
+    height: 80%;
+}
+
+.box2 {
+    justify-content: space-around;
+    align-items: center;
+    width: 900px;
+    height: 650px;
+    margin: auto;
+    display: flex;
+    background-size: cover;
+    background-position: center;
+}
+
+.column {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 70px;
+}
+
+.grid-box {
+    display: grid;
+    grid-template-columns: repeat(2, 100px);
+    grid-template-rows: repeat(2, 100px);
+    gap: 130px;
+    align-items: center;
+}
+
+.grid-item {
+    width: 180px;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.button {
+    margin: 100px 100px 100px 0px;
+    background-color: var(--yellow);
+    color: var(--red);
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 13px;
+}
